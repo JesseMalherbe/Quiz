@@ -1,0 +1,13 @@
+.verberg {
+    display: none;
+}
+body{
+    background-image: url(360_F_839688011_pjYc2uWBm0RqaB6xBZFgasICvoniDKmf.jpg);
+    background-size: cover;
+}
+header {
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    color: rgb(229, 255, 0);
+    text-shadow: 2px 2px 4px #000000;
+}   

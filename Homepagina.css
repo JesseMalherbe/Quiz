@@ -1,0 +1,31 @@
+body{
+    background-image:url(img/achert.jpg);
+    background-size: cover;
+}
+header{
+    text-align: center;
+    font-size: x-large;
+    Color :white;
+    font-style: italic;
+}
+a:link, a:visited {
+  background-color: white;
+  color: black;
+  border: 2px solid rgb(111, 5, 140);
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
+
+a:hover, a:active {
+  background-color: rgb(143, 1, 156);
+  color: white;
+}
+footer{
+    text-align: center
+    
+}
+div.quiz-container {
+    text-align: center;
+}
